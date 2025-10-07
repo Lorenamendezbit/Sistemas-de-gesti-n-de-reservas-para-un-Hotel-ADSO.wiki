@@ -1,7 +1,7 @@
 # Sistema de Gestión de Reservas para un Hotel - ADSO
 
 ---
-*Autores:* CAMILO CORREA - CRISTIAN CAMACHO
+*Autores:* CAMILO CORREA - CRISTIAN CAMACHO - 
 JAIDER MORALES – KAREN MÉNDEZ - RICARDO ROJAS<br>
 
 
